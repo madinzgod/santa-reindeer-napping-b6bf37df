@@ -8,10 +8,11 @@ Entry for the make.fun bounty
 [One Image: Santa's Reindeer Caught Napping on the Job](https://make.fun/c/u-gemsen-one-image-santa-s-reindeer-caught-napping-on-b6bf37df).
 
 A wordless picture-book gag: one chubby reindeer fast asleep curled on
-Santa's gift sack, harness half on — one bell strap buckled, the other
-strap unbuckled across the snow — while Santa leans back pulling the
-loose strap in a tug-of-war he is losing, and the loaded sleigh waits
-behind him under the Christmas Eve moon.
+Santa's gift sack, harness half on — bell straps on, one buckle strap
+dangling unfastened — while a red-faced, sweating Santa strains with
+gritted teeth on the taut harness strap, heels dug into the snow, in a
+tug-of-war he is losing, and the loaded sleigh waits behind him under
+the Christmas Eve moon.
 
 `main.py` (pure standard library) writes the 1024x1024 picture to
 `/output/entry.png`.
