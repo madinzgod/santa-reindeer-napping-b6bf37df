@@ -11,11 +11,11 @@ A wordless picture-book gag, framed tight: one enormous chubby
 reindeer fast asleep curled on Santa's gift sack, drool bubble and big
 Zzz, harness half on — bell collar buckled, the other strap unbuckled
 with its big buckle hanging loose — while a red-faced, sweating Santa
-strains with gritted teeth on the taut harness strap, heels dug into
-spraying snow and one striped sock showing as his boot slips, in a
-tug-of-war he is losing while the reindeer's snore gust swirls past
-and its harness bells shake; the gift-loaded sleigh waits behind him
-under the Christmas Eve moon.
+strains with gritted teeth on the harness strap, heels dug into
+spraying snow and one striped sock showing as his boot slips, while
+dangling a big carrot on a stick right in front of the reindeer's
+nose — and it still does not wake. The gift-loaded sleigh waits
+behind him under the Christmas Eve moon.
 
 `main.py` (pure standard library) writes the 1024x1024 picture to
 `/output/entry.png`.
