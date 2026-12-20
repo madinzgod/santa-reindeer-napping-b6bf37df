@@ -13,9 +13,10 @@ Zzz, harness half on — bell collar buckled, the other strap unbuckled
 with its big buckle hanging loose — while a red-faced, sweating Santa
 strains with gritted teeth on the harness strap, heels dug into
 spraying snow and one striped sock showing as his boot slips, while
-dangling a big carrot on a stick right in front of the reindeer's
-nose — and it still does not wake. The gift-loaded sleigh waits
-behind him under the Christmas Eve moon.
+dangling a big carrot on a fishing stick right in front of the
+reindeer's nose — earplugs in, harness bells shaking unheard, and it
+still does not wake. The gift-loaded sleigh waits behind him under
+the Christmas Eve moon.
 
 `main.py` (pure standard library) writes the 1024x1024 picture to
 `/output/entry.png`.
