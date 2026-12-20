@@ -12,8 +12,10 @@ reindeer fast asleep curled on Santa's gift sack, drool bubble and big
 Zzz, harness half on — bell collar buckled, the other strap unbuckled
 with its big buckle hanging loose — while a red-faced, sweating Santa
 strains with gritted teeth on the taut harness strap, heels dug into
-spraying snow, in a tug-of-war he is losing, and the gift-loaded
-sleigh waits behind him under the Christmas Eve moon.
+spraying snow and one striped sock showing as his boot slips, in a
+tug-of-war he is losing while the reindeer's snore gust swirls past
+and its harness bells shake; the gift-loaded sleigh waits behind him
+under the Christmas Eve moon.
 
 `main.py` (pure standard library) writes the 1024x1024 picture to
 `/output/entry.png`.
